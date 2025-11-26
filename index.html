@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analisador Léxico</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://kit.fontawesome.com/c1c43739d0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <h1>Analisador Léxico</h1>
+
+  <div class="inputs">
+    <div>
+      <h2>Adicionar Palavras</h2>
+      <input type="text" id="wordInput" placeholder="Digite uma palavra">
+      <button id="addWord">Adicionar Palavra</button>
+    </div>
+    <div>
+      <h2>Testar Tokens</h2>
+      <input type="text" id="input" placeholder="Digite um token">
+      <button id="checkTokenButton">Verificar Token</button>
+    </div>
+  </div>
+  
+  <div class="words">
+    <h3 id="wordsHeader" style="display: none;">Palavras Aceitas:</h3>
+    <p id="wordList"></p>
+  </div>
+  
+
+  <h2>Tabela de Estados</h2>
+  <table id="stateTable">
+    <thead>
+      <tr id="headerRow"></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+
+  <div class="lists">
+    <div class="list">
+      <h3>Tokens Reconhecidos</h3>
+      <ul id="acceptedList"></ul>
+    </div>
+    <div class="list">
+      <h3>Tokens Rejeitadas</h3>
+      <ul id="rejectedList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
